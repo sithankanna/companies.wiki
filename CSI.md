@@ -40,71 +40,62 @@ _[To Do: Estimate CSI's WACC to test H1]_
 
 We can break this step down into their M&A Deal Flow funnel (think of it like a sales funnel)
 
-### CSI Database of Companies > CSI Filter >  (% Outbound + % Inbound) Requests > Due Diligence > Offer > Acquire
+### CSI Database of Companies > CSI Filter > (% Outbound + % Inbound) Requests > Due Diligence > Offer > Acquire
 
-Now let's assess the competitive advantage of CSI acrosss eaacah of this dimentios 
+Now let's assess the competitive advantage of CSI across each of this dimensions.  
 
 #### 2a. Acquire Companies | CSI Database of Companies
+_Informational Advaantage_
 
 **`Sources of Competitive Advantage`**
 ```
->> Better Database of companies (Informational Advantage)
+>> Better Database of companies 
    1. More companies  (# Verticals x # Companies/Vertical)
    2. More information per company 
 ```
  
 Known facts CSI Database of Companies (TAM);: ~40k (and growing according to Apr 2018 Letters)
 
-How can you replicate Competitive Advantage  
-1. Capterra + Owler (For example)
-
-
-
-
-
-
-
-
-
 I don't see how CSI can have better information about the market compared to other PE/Strategic acquirers. 
-For example, Capterra (a VMS review website) claims to have 50k+  VMS companies on their database. 
-If you join it wth Owler, then you have company informaation too. 
-
-CSI Filter (Analytical & Behavourial Advantage)
-
-Given their experience in buying, holding and running VMS companies, CSI could claim that theyr are better 
-
-1) Assessing the value of potential aquires and 
-2) are more disciplined at only buying companies that match their criteria 
-
-
-Let's assume that 1) is true i.e. CSI is better at understanding the "peculiarities of VMS" companies due to their experience (they seem to have long standing employees and a board, so it's not just the time they ahve been operating, it's also that the people are still there.)
-
-
-Who knows if 2) will hold true for the next 10 years (horizon that I am loooking at). Too understand this we need to understand if the values of the founding members are embeeded in the culture. What is the succession plan? [Maybe we need to look at Berkshire Hathaway analysis for something similar]
+For example, Capterra (a VMS review website) claims to have 50k+ VMS companies on their database. 
+If you join it with Owler (crowdsourced company info website) and Pitchbook, then you could have a database as large as what CSI claims it has. The only caveat is that building a "clean" database is harder than you think. 
 
 
 
-(% Outbound + % Inbound) Requests
+_[ToDo: Add quote from Auren Hauffamn, on DaaS businesses]_
 
-Unlike public market asset managers, CSI can't buy companies with a click of a button. They need people on the ground reaching out to potential acquirees and building up the deal pipeline. 
+#### 2a. Acquire Companies | CSI Filter
+_Analytical & Behavioural Advantage_
 
-They get to meet more better quality companies compared to their competitors either by having
-1) % OutboundA bigger deal team 
-2) More efficient deal deam (People can reach out to more companies)
-3) More companies approacah them (% inound)
+**`Sources of Competitive Advantage`**
+```
+>> Better filter to find assess ROIC 
+>> More disciplined process to decide on attractiveness 
+```
+Given their experience in buying, holding and running VMS companies, CSI could claim that they are better at 
+1. assessing the value of potential investments and 
+1. are more disciplined at only buying companies that match their criteria 
+
+Let's assume that 1) is true i.e. CSI is better at understanding the _"peculiarities of VMS"_ [2] companies due to their experience. They seem to have long standing employees and directors, so it 
+_[Reference needed]_
+
+However, who knows if 2) will hold true for the next 10+ years. To understand this we need to understand if the values of the founding members are embedded in the culture. What is the succession plan? 
+
+
+#### 2a. Acquire Companies | (% Outbound + % Inbound) Requests
+
+**`Sources of Competitive Advantage`**
+```
+>> Bigger deal team 
+>> More efficient deal team (people can reach out to more companies)
+>> More companies approach them (increasing % inbound enquiries)
+```
+
+Unlike public market asset managers, CSI can't buy companies with a click of a button. They need people on the ground reaching out to VMS companies and building up the deal pipeline. So, they can create a moat by creating a bigger & more "efficient" deal team. This could also be engineered by increasing % inbound enquiries, thereby reducing the need to actively reach out to companies. 
 
 
 
-3) The customers are already convinced 
 
-1. They have a superior product that customers want (see the Offer section below)
-2. For outbound sales They have a superior sales organisation that can convert
-3. They have more inbound inquries compared to competitors (Lower cost for the sales engine)
-
-
-
-We can basically go to 
 	
 
 
@@ -190,3 +181,13 @@ Are verticals geography specific?
 If yes that equation becomes 
 # Geographies # Verticals/Geography x # Companies/Vertical 
 You have 3 levers to play with compared to 1 tot generate competive advantage. 
+
+
+
+References
+
+
+
+1. Capterra
+2. Owler 
+3. 
