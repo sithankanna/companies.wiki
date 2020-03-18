@@ -1,5 +1,7 @@
 # What is Constellation's Moat
 
+Unlike other analyses, let's state all the risks upfront. 
+
 ### Risk/Warning Signs: 
 1. Organic Revenue growth (very low) at ~ 2% 
 2. Companies are becoming more expensive to buy (pushing down ROIC) 
@@ -9,27 +11,29 @@
 3. Their "star" Portfolio Managers (aka "Compounders") and experienced BU Managers ("Craftsmen") leave to set up a rival shop.
 4. Decentralised method fails at a certain scale i.e. number of independent companies (we don't know what the limit is )
 
-
 ## Overview 
- What is Constellation's Moat
 
-When analysing companies - let's look at their business mode
+The structure of this memo is as follows. We will first try to identify the business model of constellation software and try to exhaustively list all the sources of competitive advantage any company could have and then test if CSI has that competitive advantage. Let's anchor our discussion to the business model of Constellation. 
 
-Raise Capital > Acquire Companies > Hold & Operate Companies > Reinvest Cash In Step 1
+### Business Model  
+### **1. Raise Capital** > **2. Acquire Companies** > **3. Hold & Operate Companies** > **4. Reinvest Cash In Step 1**
 
-Sources of Competitive Advantage 
+## Sources of Competitive Advantage 
 
+### 1. Raise Capital
 
-
-Raise Capital
-
-Sources of Competitive advantage: 
-* Company has lower WACC compared to market
+**`Sources of Competitive Advantage`**
+```
+>> Company has lower WACC compared to market
+```
 
 Constellation has the following funding sources
 	* Cash from Operations 
-	* Existing CSI Stock is overvalued (I don't know how a company could do this) 
+	* Existing CSI Stock is overvalued 
 	* CSI can raise debt cheaper compared to the market
+
+Hypothesis 1: CSI has a lower WACC compared to its peers 
+[To Do: Estimate CSI's WACC to test H1]
 
 
 Acquire Companies
