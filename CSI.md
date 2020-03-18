@@ -21,7 +21,6 @@ The structure of this memo is as follows. We will first try to identify the busi
 ## Sources of Competitive Advantage 
 
 ### 1. Raise Capital
-
 **`Sources of Competitive Advantage`**
 ```
 >> Company has lower WACC compared to market
@@ -61,8 +60,7 @@ For example, Capterra (a VMS review website) claims to have 50k+ VMS companies o
 If you join it with Owler (crowdsourced company info website) and Pitchbook, then you could have a database as large as what CSI claims it has. The only caveat is that building a "clean" database is harder than you think. 
 
 
-
-_[ToDo: Add quote from Auren Hauffamn, on DaaS businesses]_
+_[ToDo: Add quote from Auren Hauffman, on DaaS businesses]_
 
 #### 2a. Acquire Companies | CSI Filter
 _Analytical & Behavioural Advantage_
@@ -94,42 +92,20 @@ However, who knows if 2) will hold true for the next 10+ years. To understand th
 Unlike public market asset managers, CSI can't buy companies with a click of a button. They need people on the ground reaching out to VMS companies and building up the deal pipeline. So, they can create a moat by creating a bigger & more "efficient" deal team. This could also be engineered by increasing % inbound enquiries, thereby reducing the need to actively reach out to companies. 
 
 
+#### 2a. Acquire Companies | Due Diligence
+**`Sources of Competitive Advantage`**
+```
+>> Better quality information 
+>> Lower Cost (time and money)
+```
 
-
-	
-
-
-The offer to accept ratio is higher either because 
-1) They have a better value proposition (besides price) compared to the market (for PE and strrageic competitor it;s the autonomy and buy-and-never sell) while against copycats, it could be the brand reputataion it has built. 
-
-2) They have more convincing deal-makers (Don't know if this is true)
-
-
-
-Why would companies would want to join 
-
-
-
-
-
-
-
-The firms culture "seems" to hire level-headed, sober "compounders" both from a BU and Portfolio 
-
-
-Due Diligence
-
-Here the source of competitve advantage could be the quality of information and the cost (time and money) to obtain this info. Here CSI could have a competitive advantagee with thier own network of VMS BUs and maangers they can tap to get information on market (if they are lareaaday preseent in thee market), geography, or even the particular company. This is a source of aadvantage they cna continue to build. 
+Here CSI could have a competitive advantages with their own network of VMS Business Unit managers they can tap into to get on market or even company specific information. This is a source of advantage they can continue to build. 
 
 To track this they could tract their cost and time of a DD.
 
-
-
-
-
 Offer
 
-Here, the metric ot look track is the offer/acceptance ratio. What % of companies accept CSIs offeer. 
+Here, the metric to track is the offer/acceptance ratio. What % of companies accept CSIs offer. 
 
 As of their current strategy CSI promises 2 things to their customers:
 
@@ -142,11 +118,35 @@ They have a buy and "let them-be" approach that could be appealing to most compa
 
 
 Being part of a bigger family of like-minded people (being a CEO of VMS company seems like a lonely job). Side note: Each parent company under CSI seems to organise yearly conferences for portfolio companies. I wouldn't underestimate the power of this value proposition. 
+Why would companies would want to join 
+
+The offer to accept ratio is higher either because 
+1) They have a better value proposition (besides price) compared to the market (for PE and strategic competitor it's the autonomy and buy-and-never sell) while against copycats, it could be the brand reputation it has built. 
+
+2) They have more convincing deal-makers (Don't know if this is true)
 
 
 
 
-Assessing the value of potential aquires and 
+
+
+
+
+
+
+The firms culture "seems" to hire level-headed, sober "compounders" both from a BU and Portfolio 
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
