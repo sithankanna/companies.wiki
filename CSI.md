@@ -44,7 +44,7 @@ We can break this step down into their M&A Deal Flow funnel (think of it like a 
 Now let's assess the competitive advantage of CSI across each of this dimensions.  
 
 #### 2a. Acquire Companies | CSI Database of Companies
-_Informational Advaantage_
+_Informational Advantage_
 
 **`Sources of Competitive Advantage`**
 ```
@@ -77,7 +77,7 @@ Given their experience in buying, holding and running VMS companies, CSI could c
 Let's assume that 1) is true i.e. CSI is better at understanding the _"peculiarities of VMS"_ [2] companies due to their experience. They seem to have long standing employees and directors, so it 
 _[Reference needed]_
 
-However, who knows if 2) will hold true for the next 10+ years. To understand this we need to understand if the values of the founding members are embedded in the culture. What is the succession plan? 
+However, who knows if 2) will hold true for the next 10+ years. To understand this, we need to understand if the values of the founding members are embedded in the culture. What is the succession plan? 
 
 
 #### 2a. Acquire Companies | (% Outbound + % Inbound) Requests
@@ -104,37 +104,24 @@ Here CSI could have a competitive advantages with their own network of VMS Busin
 To track this they could tract their cost and time of a DD.
 
 Offer
-
+**`Sources of Competitive Advantage`**
+```
+>> Ability to offer a lower acquiring price, driven by
+   >> Better value proposition
+   >> Better "convincers" 
+```
 Here, the metric to track is the offer/acceptance ratio. What % of companies accept CSIs offer. 
+CSI could have a higher accept ratio is because: 
 
-As of their current strategy CSI promises 2 things to their customers:
+1) They have a better value proposition (besides the price). To compete against PE and strategic buyers they could use their autonomy and buy-and-hold-forever selling points. On the other hand, they could use their brand reputation against copycats. Besides that, the value prop of being a part of a bigger family of like-minded people (being a CEO of VMS company seems like a lonely job) is a something I wouldn't underestimate. Side note: Each holding company under CSI seems to organise yearly conferences for portfolio companies.  
 
-1) It's easier to convince customers with the CSI Value prop 
-2) The convincers are very good
-
-1. Autonomy 
-2. Buy-and-Hold 
-They have a buy and "let them-be" approach that could be appealing to most companies. 
-
-
-Being part of a bigger family of like-minded people (being a CEO of VMS company seems like a lonely job). Side note: Each parent company under CSI seems to organise yearly conferences for portfolio companies. I wouldn't underestimate the power of this value proposition. 
-Why would companies would want to join 
-
-The offer to accept ratio is higher either because 
-1) They have a better value proposition (besides price) compared to the market (for PE and strategic competitor it's the autonomy and buy-and-never sell) while against copycats, it could be the brand reputation it has built. 
-
-2) They have more convincing deal-makers (Don't know if this is true)
+2) They have more convincing deal-makers. Don't know if this is true. From my read of the company, it doesn't seem like they go for the [Glen Gary Glen Ross types]. Did I hear coffee is for closers? 
 
 
 
 
 
 
-
-
-
-
-The firms culture "seems" to hire level-headed, sober "compounders" both from a BU and Portfolio 
 
 
 
@@ -164,29 +151,16 @@ Advise to Mgmt:
 	* Knowledge from BU managers 
 		* Hire someone from GLG to manage run this "InfoCo" 
 		* Use see how this info can serve your Portfolio Managers 
-
-
 	* Data from BUs
-		* Find someone to explore 
-
+		* Find someone to explore how to use data to aid DDs 
 
 2. Build up the Brand value of CSI to be able to increase offer/acceptance ratio
-
 Maybe think about the playing up the exclusivity of joining the CSI club. (On the flipside, you might attract the wrong people/businesses) The venn diagram of people who want to be part of exclusive clubs might not intersect with the level-headed Craftspeople and Compounders that fit the Constellation culture. 
 
 
 
 
-Are verticals geography specific? 
-If yes that equation becomes 
-# Geographies # Verticals/Geography x # Companies/Vertical 
-You have 3 levers to play with compared to 1 tot generate competive advantage. 
-
-
-
-References
-
-
+## References
 
 1. Capterra
 2. Owler 
