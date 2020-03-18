@@ -13,10 +13,10 @@ Unlike other analyses, let's state all the risks upfront.
 
 ## Overview 
 
-The structure of this memo is as follows. We will first try to identify the business model of constellation software and try to exhaustively list all the sources of competitive advantage any company could have and then test if CSI has that competitive advantage. Let's anchor our discussion to the business model of Constellation. 
+The structure of this memo is as follows. We will first try to identify the business model of Constellation Software and try to exhaustively list all the sources of competitive advantage any company could have and then test if CSI has that competitive advantage. Let's anchor our discussion to the business model of Constellation. 
 
 ### Business Model  
-### **1. Raise Capital** > **2. Acquire Companies** > **3. Hold & Operate Companies** > **4. Reinvest Cash In Step 1**
+### **Raise Capital** > **Acquire Companies** > **Hold & Operate Companies** > **Reinvest Cash In Step 1**
 
 ## Sources of Competitive Advantage 
 
@@ -28,40 +28,41 @@ The structure of this memo is as follows. We will first try to identify the busi
 ```
 
 Constellation has the following funding sources
-	* Cash from Operations 
-	* Existing CSI Stock is overvalued 
-	* CSI can raise debt cheaper compared to the market
+* 	Cash from Operations 
+* 	Existing CSI Stock is overvalued 
+* 	CSI can raise debt cheaper compared to the market
 
-Hypothesis 1: CSI has a lower WACC compared to its peers 
-[To Do: Estimate CSI's WACC to test H1]
+_Hypothesis 1: CSI has a lower WACC compared to its peers_
+_[To Do: Estimate CSI's WACC to test H1]_
 
 
-Acquire Companies
+## 2. Acquire Companies
 
 We can break this step down into their M&A Deal Flow funnel (think of it like a sales funnel)
 
-CSI Database of Companies > CSI Filter >  (% Outbound + % Inbound) Requests > Due Diligence > Offer > Acquire
+### CSI Database of Companies > CSI Filter >  (% Outbound + % Inbound) Requests > Due Diligence > Offer > Acquire
 
-Known facts CSI Database of Companies (TAM);: ~40k (and growing accordig to Apr 2018 Letters)
+Now let's assess the competitive advantage of CSI acrosss eaacah of this dimentios 
 
+#### 2a. Acquire Companies | CSI Database of Companies
 
-How can you replicate Compettive Advante 
+**`Sources of Competitive Advantage`**
+```
+>> Better Database of companies (Informational Advantage)
+   1. More companies  (# Verticals x # Companies/Vertical)
+   2. More information per company 
+```
+ 
+Known facts CSI Database of Companies (TAM);: ~40k (and growing according to Apr 2018 Letters)
+
+How can you replicate Competitive Advantage  
 1. Capterra + Owler (For example)
 
 
 
-Sources of Competitive Advantage 
-1. Better Database of companies (Informational Advantage)
-	* More companies 
-	* More information per company 
-
- # Verticals x # Companies/Vertical 
 
 
-Are verticals geography specific? 
-If yes that equation becomes 
-# Geographies # Verticals/Geography x # Companies/Vertical 
-You have 3 levers to play with compared to 1 tot generate competive advantage. 
+
 
 
 
@@ -178,6 +179,14 @@ Advise to Mgmt:
 		* Find someone to explore 
 
 
-2. Build up the Brand value of CSI to be abale to increase offer/acceptance ratio
+2. Build up the Brand value of CSI to be able to increase offer/acceptance ratio
 
 Maybe think about the playing up the exclusivity of joining the CSI club. (On the flipside, you might attract the wrong people/businesses) The venn diagram of people who want to be part of exclusive clubs might not intersect with the level-headed Craftspeople and Compounders that fit the Constellation culture. 
+
+
+
+
+Are verticals geography specific? 
+If yes that equation becomes 
+# Geographies # Verticals/Geography x # Companies/Vertical 
+You have 3 levers to play with compared to 1 tot generate competive advantage. 
